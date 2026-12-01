@@ -55,7 +55,7 @@ a{color:inherit}
 
 .barra{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:.75rem;height:3.5rem;padding:0 1rem;
 background:color-mix(in oklch,var(--background) 82%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
-.marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;letter-spacing:-.01em;font-size:.95rem}
+.marca{display:flex;align-items:center;gap:.6rem;text-decoration:none;font-weight:600;letter-spacing:-.01em;font-size:.95rem;white-space:nowrap}
 .marca svg{width:28px;height:28px;display:block}
 .barra .hueco{flex:1}
 .boton{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;height:2.25rem;padding:0 .9rem;border-radius:calc(var(--radius) - 2px);
@@ -143,6 +143,7 @@ font-size:.8rem;color:var(--muted-foreground)}
 .heroe{grid-template-columns:minmax(0,1fr);gap:2rem;padding-top:2rem}
 .tapa{max-width:20rem;margin:0 auto}
 }
+@media (max-width:480px){.barra .gh{display:none}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lateral{transition:none}}
 @media print{.barra,.lateral,.progreso,.acciones{display:none}.marco{display:block}.lamina{break-inside:avoid}}
 """
@@ -324,7 +325,7 @@ def construir():
 <button class="boton fantasma icono" id="abre-indice" type="button" aria-label="Abrir el índice">{ICONO_MENU}</button>
 <a class="marca" href="#inicio">{marca}<span>Traición Intelectual</span></a>
 <span class="hueco"></span>
-<a class="boton fantasma" href="{REPO}">GitHub</a>
+<a class="boton fantasma gh" href="{REPO}">GitHub</a>
 <button class="boton contorno icono" id="tema" type="button" aria-label="Cambiar entre tema claro y oscuro">{ICONO_SOL}{ICONO_LUNA}</button>
 </header>
 <div class="marco">
