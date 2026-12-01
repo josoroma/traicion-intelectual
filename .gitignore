@@ -1,0 +1,11 @@
+# material de trabajo que no forma parte del libro
+data/
+
+# versiones anteriores de las láminas
+libro/img/planas/
+libro/herramientas/figuras_planas.py
+
+# sistema y cachés
+.DS_Store
+__pycache__/
+*.pyc

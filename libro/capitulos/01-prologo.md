@@ -1,0 +1,15 @@
+## Prólogo: una palabra prohibida en 1573
+
+El 13 de julio de 1573, en el Bosque de Segovia, Felipe II firmó las ordenanzas que iban a regir durante generaciones la expansión española en América. Son 148. Casi todas tratan de cosas que se pueden tocar: dónde fundar un pueblo, cuánto debe medir la plaza, hacia qué vientos se orientan las esquinas. La número 29 trata de una palabra. Manda que los descubrimientos «no se den con título y nombre de conquistas», porque el rey no quiere que el nombre dé «ocasión ni color» para hacer fuerza ni agravio a los indios. La palabra que ocupó su lugar figura en el título de las propias ordenanzas: pacificación.
+
+No fue cinismo puro. Detrás de la ordenanza había medio siglo de denuncias de frailes y juristas contra los abusos, y el texto prohíbe de verdad varias crueldades. Pero las expediciones siguieron saliendo con soldados. En enero de 1599, con esas ordenanzas en vigor, los hombres de Juan de Oñate mataron a cientos de habitantes del peñol de Ácoma, en Nuevo México. En los informes aquello también era pacificar.
+
+El decreto enseña algo que los gobernantes saben desde siempre y sus súbditos olvidan en cada generación: el nombre de un acto decide cuánta resistencia encuentra. Quien se opone a una conquista tiene la palabra de su lado. Quien se opone a una pacificación tiene que explicar primero por qué está contra la paz.
+
+El rey firmó la ordenanza; la redactaron los juristas del Consejo de Indias, hombres de universidad a los que en Castilla se llamaba letrados. Uso esa palabra en todo el libro para nombrar a quienes viven de producir palabras e ideas, del profesor al periodista y del asesor al experto de guardia. Hace cien años, en 1927, Julien Benda los acusó en París de traición. Dijo que habían abandonado el oficio de buscar la verdad para servir a las pasiones políticas de su tiempo, que entonces eran la nación, la clase y la raza. Tenía razón y se quedó corto. Benda describió una caída moral; yo quiero describir un empleo, con su patrón y su sueldo.
+
+Los que mandan son pocos y viven de lo que producen los muchos. No pueden sostenerse solo con la fuerza, que es cara, así que necesitan que los muchos crean que obedecer es justo o, por lo menos, normal. Esa creencia está hecha de palabras, y las palabras tienen fabricantes. A los fabricantes les conviene, por razones que nada tienen de misteriosas, trabajar para quien paga fijo. El producto que entregan es un vocabulario en el que los actos de quien manda no suenan a lo que son. Las técnicas de ese vocabulario son pocas y viejas. Quien las conoce ya no lee igual un periódico ni un decreto.
+
+Los que pensaron este asunto antes que yo no llegaron a ver dos novedades. Hoy cualquiera puede publicar y casi nadie consigue hacerse oír. Y hay máquinas que redactan en segundos la prosa que antes exigía una oficina entera. La tercera parte se ocupa de las dos.
+
+Lo que aquí se cuenta con fecha ocurrió y se puede comprobar; la nota final dice dónde. Las interpretaciones son mías, y usted hará bien en tratarlas como yo trato las oficiales: pidiéndoles cuentas.
